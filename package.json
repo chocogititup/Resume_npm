@@ -1,0 +1,36 @@
+{
+  "name": "syedammarhashmi-resume",
+  "version": "1.0.0",
+  "description": "Syed Ammar Hashmi's interactive resume as an npm package",
+  "keywords": [
+    "resume",
+    "cv",
+    "software developer",
+    "fullstack",
+    "syed ammar hashmi"
+  ],
+  "homepage": "https://github.com/chocogititup/Resume_npm#readme",
+  "bugs": {
+    "url": "https://github.com/chocogititup/Resume_npm/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chocogititup/Resume_npm.git"
+  },
+  "license": "MIT",
+  "author": "Syed Ammar Hashmi",
+  "main": "index.js",
+  "bin": {
+    "syedammarhashmi": "./index.js"
+  },
+  "scripts": {
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "dependencies": {
+    "inquirer": "^8.2.6",
+    "chalk": "^4.1.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
