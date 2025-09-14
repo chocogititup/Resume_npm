@@ -1,0 +1,85 @@
+{
+    "About Me": [
+        "I am a 23 year old Software Developer based in India.",
+        "I have worked as a Fullstack Developer and data analyst intern.",
+        "I love PC games, comics, and Table Tennis",
+        "I love food and exploring new places to eat."
+    ],
+    "Experience": [
+        {
+            "Company": "Varcons Technologies",
+            "Location": "Bengaluru",
+            "Role": "SDE Intern",
+            "Duration": "08/2024 - 02/2025",
+            "Details": [
+                "Handled end-to-end development of 2 web applications as Fullstack Intern, managing databases, UI, and server-side logic.",
+                "Performed code assessments, quality assurance, followed SDLC, and utilized agile methodologies.",
+                "Contributed to performance and scalability enhancements."
+            ]
+        },
+        {
+            "Company": "Cranes Varsity",
+            "Location": "Bengaluru",
+            "Role": "Data Analyst Intern",
+            "Duration": "09/2022 - 11/2022",
+            "Details": [
+                "Analyzed Databases and worked with both Relational and Non-Relational databases.",
+                "Utilized libraries like NumPy, Pandas, Matplotlib.",
+                "Assessed code and performed debugging."
+            ]
+        }
+    ],
+    "Education": [
+        {
+            "Institution": "Bangalore College Of Engineering And Technology",
+            "Location": "Bengaluru, India",
+            "Degree": "Bachelor of Engineering - BE Computer Science",
+            "Duration": "11/2021 - 07/2025"
+        }
+    ],
+    "Projects": [
+        {
+            "Name": "Finance-Tracker",
+            "Duration": "01/2024 - 05/2024",
+            "Description": [
+                "A finance tracking tool aimed at simplifying personal financial management",
+                "Personal finance tracker application, implemented as a command-line interface, utilizing Java.",
+                "Enables users to track income and expenses, categorize transactions, and view summaries."
+            ]
+        },
+        {
+            "Name": "College Rating System",
+            "Duration": "10/2024 - 01/2025",
+            "Description": [
+                "A platform designed for enhancing student interactions and feedback on colleges.",
+                "Secure login, reviews, aggregated ratings, optimized for both desktop and mobile devices.",
+                "JavaScript and React were utilized for interactivity, Node.js served as the runtime env, and MongoDB was implemented as the NoSQL database."
+            ]
+        },
+        {
+            "Name": "Flight delay prediction",
+            "Duration": "02/2025 - 02/2025",
+            "Description": [
+                "Project to predict flight delays using various machine learning techniques",
+                "Performed Data Preprocessing, EDA, and Feature Engineering."
+            ]
+        }
+    ],
+    "Technical Skills": [
+        "JavaScript",
+        "TypeScript",
+        "Angular",
+        "React Native",
+        "HTML and CSS",
+        "C# / .NET",
+        "Node.js",
+        "MongoDB",
+        "Python",
+        "Java"
+    ],
+    "Contact": [
+        "LinkedIn: syedammarhashmi",
+        "GitHub: chocogititup",
+        "Email: Available upon request"
+    ]
+}
